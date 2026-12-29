@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DDS_CustomJobs</AssemblyName>
+    <RootNamespace>DDS_CustomJobs</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>Custom Side-Hustle Job Modules, Streaks &amp; SideGigs App for Dumpster Diver Simulator</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DDS_ModFramework\DDS_ModFramework.csproj" />
+  </ItemGroup>
+</Project>

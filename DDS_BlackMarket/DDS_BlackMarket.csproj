@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DDS_BlackMarket</AssemblyName>
+    <RootNamespace>DDS_BlackMarket</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>ShadowNet Midnight Fence, Stolen Goods Dealer, Underground Perks &amp; Heat System for Dumpster Diver Simulator</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DDS_ModFramework\DDS_ModFramework.csproj" />
+  </ItemGroup>
+</Project>

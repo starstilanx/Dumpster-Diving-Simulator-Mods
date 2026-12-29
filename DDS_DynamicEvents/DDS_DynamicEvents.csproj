@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DDS_DynamicEvents</AssemblyName>
+    <RootNamespace>DDS_DynamicEvents</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>Dynamic Town Events, Weather Surges, Blackouts &amp; Festivals for Dumpster Diver Simulator</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DDS_ModFramework\DDS_ModFramework.csproj" />
+  </ItemGroup>
+</Project>

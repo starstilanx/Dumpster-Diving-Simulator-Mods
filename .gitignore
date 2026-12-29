@@ -1,0 +1,52 @@
+# Game source / decompiled assemblies (never commit)
+src/
+
+# Local deployment script & personal save backups
+deploy.ps1
+SaveBackups/
+
+# Large binary asset packs (distributed via GitHub Releases)
+DDS_PrefabLoader/CustomPrefabs/
+**/CustomMusic/
+
+# Release staging & archives
+dist/
+release/
+releases/
+*.zip
+*.7z
+
+# .NET build artifacts
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.nupkg
+*.snupkg
+*.cache
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# IDE & editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+
+# Runtime logs & diagnostic dumps
+*.log
+scene_audit.txt
+generation_report.txt
+crosshair_notes.txt
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store

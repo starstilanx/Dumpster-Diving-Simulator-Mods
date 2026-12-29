@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DDS_ScrapMarketTicker</AssemblyName>
+    <RootNamespace>DDS_ScrapMarketTicker</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>ScrapCrypto, Commodities Futures &amp; Live Stock Ticker Exchange for Dumpster Diver Simulator</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DDS_ModFramework\DDS_ModFramework.csproj" />
+  </ItemGroup>
+</Project>

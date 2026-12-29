@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DDS_StorageWars</AssemblyName>
+    <RootNamespace>DDS_StorageWars</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>StorageWars Expanded — Themed Units, Rival Bidder AI, Scouting &amp; Jackpots for Dumpster Diver Simulator</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DDS_ModFramework\DDS_ModFramework.csproj" />
+  </ItemGroup>
+</Project>
